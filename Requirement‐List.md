@@ -37,5 +37,4 @@
 卖家 | 商品全量管理、订单管理、账号管理
              
 
-[📥 点击下载本文档（PDF）](https://github.com/sjj124390/-/blob/main/docs/需求清单与业务规则说明.pdf)
 
