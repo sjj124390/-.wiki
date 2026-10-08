@@ -25,13 +25,8 @@
 <img width="1108" height="2232" alt="image" src="https://github.com/user-attachments/assets/e0a9c2ef-6076-4141-a810-8cf1b48cbd94" />
 
 ### 2.3 交易状态变更流程
-在售 → 提交购买 → 待交易（冻结）
-                ↓
-          ┌─────┴─────┐
-          ↓           ↓
-       交易成功     交易失败
-          ↓           ↓
-    商品下架+补货  恢复在售状态
+<img width="1132" height="1300" alt="image" src="https://github.com/user-attachments/assets/27fb1703-e47d-4956-877d-c765705c659f" />
+
 ### 2.4 卖家后台操作流程
 1. 卖家输入账号密码登录后台
 2. 进入商品管理页：可发布新商品、查看商品列表、手动冻结商品
